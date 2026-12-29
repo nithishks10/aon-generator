@@ -1,0 +1,47 @@
+# Data, registry, results, images and progress files are never committed
+output/
+*.json
+*.jsonl
+*.csv
+*.tsv
+*.xls
+*.xlsx
+*.xlsm
+*.parquet
+*.db
+*.sqlite*
+*.pdf
+*.zip
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.tif
+*.tiff
+*.gif
+*.bmp
+*.heic
+
+# Credentials
+.env
+.env.*
+rclone.conf
+*credentials*
+*token*
+*.pem
+*.key
+*.p12
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Backups, temporary and system files
+*.bak
+*.tmp
+*.partial
+*.log
+~$*
+.DS_Store
